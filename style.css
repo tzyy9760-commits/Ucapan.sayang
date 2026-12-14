@@ -1,0 +1,144 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe0ed, #ffb6d1, #ffd6e7);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px 25px;
+  background: rgba(255,255,255,0.65);
+  border: 2px solid white;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px #d96b9b55;
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(10px);
+}
+
+.tag {
+  color: #e65b96;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  color: #e64f91;
+  font-size: 35px;
+  margin-top: 18px;
+}
+
+h2 {
+  color: #c94d83;
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+.cake {
+  font-size: 90px;
+  margin: 25px 0;
+  animation: bounce 2s infinite;
+}
+
+.intro {
+  color: #a64d75;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+button {
+  border: none;
+  background: linear-gradient(135deg, #ff69a6, #e83e85);
+  color: white;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 6px 15px #e83e8555;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:active {
+  transform: scale(0.93);
+}
+
+.message {
+  display: none;
+  margin-top: 25px;
+  padding: 22px 17px;
+  background: #fff0f6;
+  border-radius: 20px;
+  animation: appear 0.7s ease;
+}
+
+.message.show {
+  display: block;
+}
+
+.message p {
+  color: #a34d75;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 18px;
+}
+
+.end {
+  color: #e64f91;
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 28px;
+  color: #c75b8b;
+  font-size: 12px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ff4f98;
+  font-size: 22px;
+  animation: float 6s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
